@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "FitAI Coach",
+    "slug": "fitai-coach",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0F",
+    "splash": {
+      "backgroundColor": "#0A0A0F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.fitai.coach"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0F"
+      },
+      "package": "com.fitai.coach"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
